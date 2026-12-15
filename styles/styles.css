@@ -532,7 +532,8 @@ section {
   color: var(--color-primary);
 }
 
-.portfolio-item:hover .hover-items {
+.portfolio-item:hover .hover-items,
+.portfolio-item:focus-within .hover-items {
   opacity: 1;
   transform: scale(1);
 }
